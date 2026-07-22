@@ -181,6 +181,8 @@ AgentHistoryList.json
 
 # For Sharing (.pem files)
 .gradio/
+node_modules/
+*.tsbuildinfo
 
 # For Docker
 data/

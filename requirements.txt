@@ -1,6 +1,7 @@
 browser-use==0.1.48
 pyperclip==1.9.0
-gradio==5.27.0
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.34,<1.0
 json-repair
 langchain-mistralai==0.2.4
 MainContentExtractor==0.0.4
